@@ -205,7 +205,7 @@ body[data-kind="home"] .search-row, .search-row { margin-left: auto; margin-righ
   @media screen and (min-width: 561px) {
     .grid { align-items: stretch; }
     .card:not(.has-table) { display: grid; grid-template-rows: subgrid; row-gap: 0; align-content: start; grid-row: span 6; }
-    .card-compact:not(.has-table) { grid-row: span 4; }
+    .card-compact:not(.has-table), .card-simple { grid-row: span 4; }
     .card:not(.has-table) > .grade-badge { justify-self: start; align-self: start; }
     .card:not(.has-table) > .formula-math { align-self: center; width: 100%; }
     .card:not(.has-table) > .legend { align-self: start; }
@@ -263,6 +263,16 @@ body[data-kind="home"] .search-row, .search-row { margin-left: auto; margin-righ
 .value-table th:last-child, .value-table td:last-child { border-right: 0; }
 .value-table thead th { background: #F1F5F9; font-weight: 700; }
 .value-table tbody th { background: #F8FAFC; font-style: italic; }
+.value-table-tex { font-size: 1rem; }
+.value-table-tex th, .value-table-tex td { padding: 6px 10px; min-width: 64px; }
+.value-table-tex thead th { font-weight: 400; background: #F8FAFC; }
+.value-table-tex .corner { font-style: normal; }
+.value-table-tex tr.alt-row th { background: #FFF5EC; }
+.value-table-tex tbody th { font-style: normal; white-space: nowrap; }
+.value-table-tex .split { border-left: 3px solid #94A3B8; }
+.value-table-tex .no-value { background: #F1F5F9; color: var(--text-muted); font-size: .78rem; line-height: 1.15; white-space: normal; }
+.value-table-tex .unit { display: block; font-size: .7rem; color: var(--text-muted); line-height: 1.1; }
+.value-table-tex .katex { font-size: 1.05em; }
 .value-table tbody tr:last-child th, .value-table tbody tr:last-child td { border-bottom: 0; }
 
 .card-compact { padding: 14px; }
@@ -389,4 +399,8 @@ body[data-kind="home"] .search-row, .search-row { margin-left: auto; margin-righ
   .value-table-wrap { overflow: visible; border-radius: 4px; }
   .value-table { font-size: 8pt; white-space: normal; table-layout: fixed; }
   .value-table th, .value-table td { padding: 3px 2px; }
+  .value-table-tex th, .value-table-tex td { min-width: 0; padding: 2px 1px; }
+  .value-table-tex .katex { font-size: 7.5pt; }
+  .value-table-tex .no-value { font-size: 5.5pt; }
+  .value-table-tex .unit { font-size: 5.5pt; }
 }
