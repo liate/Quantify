@@ -273,6 +273,12 @@ body[data-kind="home"] .search-row, .search-row { margin-left: auto; margin-righ
 .value-table-tex .no-value { background: #F1F5F9; color: var(--text-muted); font-size: .78rem; line-height: 1.15; white-space: normal; }
 .value-table-tex .unit { display: block; font-size: .7rem; color: var(--text-muted); line-height: 1.1; }
 .value-table-tex .katex { font-size: 1.05em; }
+.value-table-pairs { table-layout: fixed; }
+.value-table-pairs thead th { font-weight: 700; font-size: .95rem; background: #F1F5F9; padding: 10px 12px; white-space: normal; }
+.value-table-pairs td { padding: 8px 12px; white-space: normal; overflow-wrap: anywhere; }
+.value-table-pairs td .katex { font-size: 1.1em; }
+.value-table-pairs td.empty { background: #FAFAFB; }
+.value-table-pairs tbody tr:nth-child(even) td { background: #F8FAFC; }
 .value-table tbody tr:last-child th, .value-table tbody tr:last-child td { border-bottom: 0; }
 
 .card-compact { padding: 14px; }
@@ -401,6 +407,9 @@ body[data-kind="home"] .search-row, .search-row { margin-left: auto; margin-righ
   .value-table th, .value-table td { padding: 3px 2px; }
   .value-table-tex th, .value-table-tex td { min-width: 0; padding: 2px 1px; }
   .value-table-tex .katex { font-size: 7.5pt; }
+  .value-table-pairs td { padding: 3px 4px; }
+  .value-table-pairs td .katex { font-size: 8pt; }
+  .value-table-pairs thead th { font-size: 8pt; padding: 3px 4px; }
   .value-table-tex .no-value { font-size: 5.5pt; }
   .value-table-tex .unit { font-size: 5.5pt; }
 }
